@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Page</title>
+    <style>
+        *{
+            margin: 0;padding: 0;box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        header{
+            background-color: #fff;
+            color: #000;
+            text-align: center;
+            padding: 25px;
+            font-size: 48px;
+            text-transform: uppercase;
+        }
+        nav{
+            background-color: #242424;
+            padding: 10px;
+        }
+        nav a{
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            margin-right: 17px;
+            display: inline-block;
+            text-transform: uppercase;
+        }
+        .contenar{
+         display: flex; 
+         justify-content: space-between;
+         max-width: 95%;
+         margin: 0 auto;
+         padding: 20px;
+
+        }
+        article p{
+            text-align: justify;
+        }
+        main{
+            flex: 2;
+            
+        }
+        article{
+            margin-bottom: 20px;
+            padding: 10px 20px ;
+            border: 1px solid rgb(145, 145, 145);
+            margin-right: 10px;
+        }
+        aside{
+            flex: 1;
+            background-color: #c9c9c9;
+            padding: 10px;
+        }
+        aside ul{
+            list-style: none;
+            padding-left: 25px;
+        }
+        footer{
+            margin-top: 100px;
+            background-color: #242424;
+            color: #fff;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+         
+            font-size: 22px; 
+        }
+        
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1> welcome to my blog page </h1>
+    </header>
+   
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#html">Html</a>
+            <a href="#css">CSS</a>
+            <a href="#js">JS</a>
+            <a href="#react">React js</a>
+        </nav>
+        <div class="contenar">
+         <main>
+            <article id="html">
+                <h2>HTML</h2>
+                <p> HTML stands for HyperText Markup Language. It is 
+					used to design the web pages. With the help of HTML, 
+					you can create a complete website structure. HTML 
+					is the combination of Hypertext and Markup language. 
+					Hypertext defines the link between the web pages 
+					and markup language defines the text document within 
+					the tag that define the structure of web pages. </p>
+            </article>
+            <article id="css">
+                <h2>CSS</h2>
+                <p> CSS (Cascading Style Sheets) is used to styles web 
+					pages. Cascading Style Sheets are fondly referred 
+					to as CSS. The reason for using this is to simplify 
+					the process of making web pages presentable. It allows 
+					you to apply styles on web pages. More importantly, 
+					it enables you to do this independently of the HTML 
+					that makes up each web page.  </p>
+            </article>
+            <article id="js">
+                <h2>JAVASCRIPT </h2>
+                <p> JavaScript (JS) is the most popular lightweight, 
+					interpreted compiled programming language. It can 
+					be used for both Client-side as well as Server-side 
+					developments. JavaScript also known as a scripting 
+					language for web pages. This JavaScript Tutorial is 
+					designed to help both beginners and experienced 
+					professionals master the fundamentals of JavaScript 
+					and unleash their creativity to build powerful web 
+					applications. From basic syntax and data types to 
+					advanced topics such as object-oriented programming 
+					and DOM manipulation.  </p>
+            </article>
+            <article id="react">
+                <h2>REACT JS </h2>
+                <p> ReactJS is a declarative, efficient, and flexible 
+					JavaScript library for building user interfaces. 
+					It is an open-source, component-based front-end 
+					library that is responsible only for the view layer 
+					of the application. ReactJS is not a framework, it 
+					is just a library developed by Facebook to solve 
+					some problems that we were facing earlier. </p>
+            </article>         
+            <article id="java">
+                <h2>java </h2>
+                <p> Java is a high-level, object-oriented programming language developed by Sun Microsystems. It is widely used for building desktop applications, web applications, Android apps, and enterprise software. Java follows the principle of “Write Once, Run Anywhere,” meaning code written in Java can run on any device that supports the Java Virtual Machine (JVM). It is known for its security, portability, multithreading, and strong memory management. Java is beginner-friendly and widely used in industries for large-scale software development. Popular frameworks like Spring and Hibernate are built using Java. ☕💻 </p>
+            </article>         
+            <article id="python">
+                <h2>python </h2>
+                <p> Python is a powerful, easy-to-learn, high-level programming language known for its simple syntax and readability. It is used in web development, artificial intelligence, machine learning, data science, automation, cybersecurity, and software development. Python supports multiple programming styles, including object-oriented and functional programming. Because of its large collection of libraries and frameworks, developers can build applications quickly and efficiently. Popular platforms like YouTube, Instagram, and Spotify use Python in different ways. It is one of the best programming languages for beginners and is highly demanded in the tech industry today. 🐍⚡ </p>
+            </article>         
+            <article id="c">
+                <h2>C </h2>
+                <p> C is a procedural programming language developed by Dennis Ritchie. It is considered the foundation of many modern programming languages such as C++, Java, and Python. C is widely used for system programming, operating systems, embedded systems, and hardware-level applications because it provides direct memory access and high performance. It is fast, efficient, and suitable for creating software that requires speed and control over hardware resources. Learning C helps programmers understand core programming concepts like memory management, pointers, functions, arrays, and data structures in a deeper and more practical way. ⚙️🖥️ </p>
+            </article>         
+            <article id="go">
+                <h2>Go </h2>
+                <p> Go, also known as Golang, is an open-source programming language developed by Google. It is designed to be simple, fast, and efficient for building modern software applications, cloud services, APIs, and backend systems. Go supports concurrency using goroutines, allowing developers to perform multiple tasks simultaneously with better performance. It has clean syntax, fast compilation speed, and strong security features. Go is commonly used in cloud computing, DevOps tools, and scalable web applications. Popular technologies like Docker and Kubernetes are built using Go because of its speed and reliability. 🚀☁️ </p>
+            </article>         
+            <article id="rust">
+                <h2>rust </h2>
+                <p> Rust is a modern systems programming language focused on speed, memory safety, and performance. It was developed by Mozilla and is widely appreciated for preventing common programming errors such as null pointer issues and memory leaks. Rust is used in operating systems, game engines, embedded systems, and performance-critical applications. It provides high-level safety features without sacrificing execution speed. Developers prefer Rust for secure and reliable software development. Its ownership and borrowing system make memory management efficient and safe. Rust is becoming increasingly popular in modern software engineering and cybersecurity industries. 🦀🔥 </p>
+            </article>         
+            <article id="node js">
+                <h2>node js </h2>
+                <p> Node.js is an open-source JavaScript runtime environment that allows developers to run JavaScript outside the browser. It is mainly used for backend development, APIs, real-time applications, and server-side programming. Node.js uses an event-driven, non-blocking architecture, making it fast and efficient for handling multiple requests simultaneously. Developers can build full-stack applications using JavaScript for both frontend and backend. It is widely used for chat applications, streaming platforms, and scalable web services. Popular companies like Netflix and PayPal use Node.js for high-performance applications and fast data processing. 🌐⚡ </p>
+            </article>         
+            <article id="angular">
+                <h2>angular </h2>
+                <p> Angular is a TypeScript-based frontend web development framework developed by Google. It is used to build dynamic, single-page web applications with powerful features and organized architecture. Angular provides tools for routing, form handling, dependency injection, and component-based development. It helps developers create fast, scalable, and maintainable applications efficiently. Angular supports two-way data binding, making communication between the user interface and application logic smooth and automatic. Many enterprise-level applications use Angular because of its strong structure and performance optimization capabilities. It is widely used in professional frontend development. 🔺💻 </p>
+            </article>         
+            <article id="w3css">
+                <h2>w3css </h2>
+                <p> W3.CSS is a lightweight CSS framework developed by W3Schools for designing responsive and mobile-friendly websites quickly. It provides ready-made classes for layouts, buttons, cards, colors, animations, navigation bars, and responsive grids. Unlike other frameworks, W3.CSS is simple, fast, and does not depend on JavaScript libraries. Beginners often use it because it reduces the amount of custom CSS needed for web design. It helps developers create clean and modern user interfaces with minimal coding effort. W3.CSS is suitable for small projects, portfolios, educational websites, and responsive web applications. 🎨 </p>
+            </article>         
+            <article id="db">
+                <h2>DATABASE </h2>
+                <p> A database is an organized collection of data stored electronically for easy access, management, and updating. Databases are used in websites, applications, schools, banks, hospitals, and businesses to store information securely and efficiently. Database Management Systems (DBMS) such as MySQL, MongoDB, PostgreSQL, and Oracle help users interact with databases. Databases allow operations like storing, retrieving, editing, and deleting data quickly. They improve data accuracy, security, and performance. Modern applications rely heavily on databases for handling user information, transactions, analytics, and large amounts of structured or unstructured data. 🗄️💾 </p>
+            </article>         
+            <article id="data">
+                <h2>data </h2>
+                <p> Data refers to raw facts, figures, information, or observations collected for analysis and processing. It can exist in different forms such as text, numbers, images, audio, or videos. In computer science, data is processed to generate meaningful information and support decision-making. Data plays a major role in fields like artificial intelligence, business analytics, machine learning, healthcare, and web applications. It can be structured, semi-structured, or unstructured depending on its format. Proper storage and management of data help organizations improve efficiency, predict trends, and make smarter business decisions. 📊📁 </p>
+            </article>         
+            <article id="network">
+                <h2>Network </h2>
+                <p> A computer network is a system in which multiple computers and devices are connected to share resources, data, and communication services. Networks can be connected using wired or wireless technologies. Common examples include the internet, local area networks (LAN), and wide area networks (WAN). Networking allows users to share files, printers, internet connections, and applications efficiently. Important networking devices include routers, switches, and servers. Computer networks are essential for businesses, schools, cloud computing, and communication systems. They improve collaboration, data transfer speed, and access to online services worldwide. 🌐🔗 </p>
+            </article>         
+                   
+        </main>
+        <aside>
+            <h2>Recent Posts </h2>
+            <ul>
+                <li><a href="#html">HTML</a></li>
+                <li><a href="#css">CSS</a></li>
+                <li><a href="#js">JavaScript</a></li>
+                <li><a href="#react">React JS</a></li>
+                <li><a href="#java">JAVA</a></li>
+                <li><a href="#python">PYTHON</a></li>
+                <li><a href="#c">C language</a></li>
+                <li><a href="#go">GO</a></li>
+                <li><a href="#rust">rust</a></li>
+                <li><a href="#node js">NODE js</a></li>
+                <li><a href="#angular">ANGULAR</a></li>
+                <li><a href="#w3css">W3CSS</a></li>
+                <li><a href="#db">DATABASE</a></li>
+                <li><a href="#data">DATA</a></li>
+                <li><a href="#network">Network</a></li>
+            </ul>
+        </aside>
+     
+</div>
+<footer>
+    <p>&copy; 2026 ROHIT BLOG POST All Rights Reserved. </p>
+</footer>
+    
+</body>
+</html>
